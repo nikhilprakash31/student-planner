@@ -1,222 +1,314 @@
-# Student Planner
+# 📚 Student Planner
 
-A lightweight, browser-based study planner built with **HTML, CSS, and vanilla JavaScript**. It helps students organize subjects around deadlines, plan weekly study tasks, run focused study sessions, and track subject progress and study streaks.
+### Plan Better. Stay Focused. Make Progress.
 
-> This project runs entirely in the browser. It does not require a backend, database server, package manager, or build step.
+\<p align="center">
+&#x20; A web-based academic productivity dashboard designed to help students organize subjects, manage weekly schedules, track study progress, and build consistent study habits.
+\</p>
 
-## Overview
+\<p align="center">
+&#x20; \<a href="[https://student-planner-hazel.vercel.app/](https://student-planner-hazel.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Visit%20Application-6C63FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Application-6C63FF?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/nikhilprakash31/student-planner](https://github.com/nikhilprakash31/student-planner)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge\&logo=github)" alt="GitHub">
+&#x20; \</a>
+\</p>
 
-The Student Planner brings a few everyday study tools into one interface:
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)">
+&#x20; \<img src="[https://img.shields.io/badge/Storage-LocalStorage-orange?style=flat-square](https://img.shields.io/badge/Storage-LocalStorage-orange?style=flat-square)">
+&#x20; \<img src="[https://img.shields.io/badge/Deployed%20on-Vercel-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=flat-square\&logo=vercel)">
+\</p>
 
-- **Subject management** — add subjects with a priority and deadline.
-- **Deadline awareness** — view the due date and an approximate number of days remaining.
-- **Progress tracking** — update each subject's completion percentage.
-- **Weekly schedule** — assign tasks to weekday/time slots and mark them complete.
-- **Study timer** — run a configurable countdown session.
-- **Study streak** — increase a daily streak when a timer session finishes.
-- **Browser persistence** — keep planner data in the browser using `localStorage`.
-- **Study music** — access an embedded Spotify study playlist.
+---
 
-## Preview
+## 📌 Overview
 
-Add screenshots of the running application to the repository and update the paths below:
+**Student Planner** is a lightweight, browser-based academic productivity application built to simplify everyday study management.
 
-| Main dashboard | Subject and progress tracking |
-|---|---|
-| `docs/screenshots/dashboard.png` | `docs/screenshots/subjects-progress.png` |
+Managing multiple subjects, assignment deadlines, weekly study plans, and personal productivity can become difficult without a structured system.
 
-| Weekly schedule | Study timer |
-|---|---|
-| `docs/screenshots/schedule.png` | `docs/screenshots/timer.png` |
+Student Planner brings these activities together in a single dashboard, allowing students to organize their academic responsibilities, monitor progress, and maintain focused study sessions.
 
-If screenshots are not available yet, remove this section until they are added. Do not commit empty or misleading screenshots.
+The application uses vanilla JavaScript and browser LocalStorage to provide an interactive experience without requiring a backend server or database setup.
 
-## Built With
+### 🌐 Live Demo
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Page structure and planner sections |
-| CSS3 | Layout, responsive styling, gradients, transitions, and visual effects |
-| JavaScript (ES6+) | Application logic, DOM updates, timer, and event handling |
-| Browser `localStorage` | Persistence of subjects, schedule tasks, and streak information |
-| Font Awesome 6 | Interface icons |
-| Spotify Embed | Embedded study playlist |
+[**Launch Student Planner →**](https://student-planner-hazel.vercel.app/)
 
-## Features
+---
 
-### 1. Subject management
+## 🖥️ Application Preview
 
-Users can add a subject by providing:
+\<p align="center">   \<img src="study planner.png" alt="Student Planner Application Dashboard" width="100%"> \</p>
 
-- Subject name
-- Priority: High, Medium, or Low
-- Deadline
+\<p align="center">   \<em>Student Planner dashboard — subject management, academic scheduling, focused study sessions, music integration, and progress tracking.\</em> \</p>
 
-Each subject is displayed as a card. Cards are ordered by deadline and include a progress slider and a delete action.
+---
 
-### 2. Deadline indicators
+## ✨ Features
 
-The subject card displays the deadline and the calculated number of days remaining. The interface assigns a visual status:
+\<table> \<tr> \<td width="50%">
 
-- **Urgent:** three days or fewer
-- **Approaching:** four to seven days
-- **Normal:** more than seven days
+### 📚 Subject Management
 
-These labels are based on the current date in the browser.
+- Add and manage academic subjects.
+- Set individual subject deadlines.
+- Assign High, Medium, and Low priorities.
+- Track subject completion percentages.
+- Remove subjects when no longer needed.
 
-### 3. Progress tracker
+\</td> \<td width="50%">
 
-Each subject has a progress value from 0% to 100%. Moving the slider updates the subject's progress. Subjects at 100% appear in the progress tracker as completed.
+### 📅 Academic Scheduling
 
-### 4. Weekly academic schedule
+- Weekly Monday–Friday timetable.
+- Organize study activities by time.
+- Add tasks to schedule slots.
+- Mark completed activities.
+- Maintain a structured study routine.
 
-The schedule provides weekday columns from Monday to Friday and clickable time slots. Select a slot to enter a task, then leave the field to save it. Each saved task can be marked complete with its checkbox.
+\</td> \</tr> \<tr> \<td width="50%">
 
-The current interface defines schedule slots for 09:00–16:00 on weekdays.
+### ⏱️ Study Timer
 
-### 5. Study timer
+- Configurable countdown sessions.
+- Custom study duration.
+- Real-time countdown display.
+- Session completion notification.
+- Study streak integration.
 
-The timer accepts a session length from 1 to 120 minutes and starts a countdown. When the countdown reaches zero, the application displays a completion alert and updates the study streak.
+\</td> \<td width="50%">
 
-### 6. Study streak
+### 📊 Progress Tracking
 
-A streak is updated when a timed study session is completed. The streak and the date of the last completed session are stored locally in the browser.
+- Monitor subject completion.
+- Identify completed subjects.
+- Track consecutive study days.
+- View study streak information.
+- Monitor academic progress.
 
-### 7. Study music
+\</td> \</tr> \<tr> \<td width="50%">
 
-The application includes an embedded Spotify playlist. Playback and availability depend on Spotify and the user's browser/network settings.
+### 🎵 Study Music
 
-## Getting Started
+- Integrated Spotify playlist.
+- Embedded music player.
+- Access focus-oriented music.
+- Listen while managing study tasks.
 
-### Requirements
+\</td> \<td width="50%">
 
-- A modern web browser
-- Git (optional, for cloning)
-- No additional runtime or package installation is required
+### 💾 Data Persistence
 
-### Run locally
+- Browser-based LocalStorage.
+- Save subject information.
+- Preserve weekly schedule tasks.
+- Maintain study streak information.
+- Retain data between browser sessions.
 
-**Option 1: Download the repository**
+\</td> \</tr> \</table>
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in a browser.
+---
 
-**Option 2: Clone with Git**
+## 🛠️ Technology Stack
 
-```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
+| Technology        | Role                                                     |
+| ----------------- | -------------------------------------------------------- |
+| HTML5             | Application structure and interface                      |
+| CSS3              | Dashboard styling, layouts, gradients and visual effects |
+| JavaScript (ES6+) | Application logic, DOM manipulation and event handling   |
+| LocalStorage API  | Client-side data persistence                             |
+| Font Awesome      | Interface icons                                          |
+| Spotify Embed     | Study music integration                                  |
+| Vercel            | Hosting and deployment                                   |
+
+---
+
+## 🏗️ Application Architecture
+
+The application follows a simple client-side architecture where JavaScript manages user interactions and updates the interface.
+
+```mermaid
+flowchart TD
+    A["Student Planner Dashboard"]
+
+    A --> B["Subject Management"]
+    A --> C["Academic Schedule"]
+    A --> D["Study Timer"]
+    A --> E["Progress Tracker"]
+    A --> F["Study Music"]
+
+    B --> G["JavaScript Application Logic"]
+    C --> G
+    D --> G
+    E --> G
+
+    G --> H[("Browser LocalStorage")]
+    F --> I["Spotify Embed"]
+
+    H --> J["Saved Subjects"]
+    H --> K["Schedule Data"]
+    H --> L["Study Streak"]
 ```
 
-Open `index.html` in your browser.
+### Application Workflow
 
-For a local development server, you can also use the VS Code **Live Server** extension. The project does not require a compilation step.
+1. The application initializes and retrieves previously saved information.
+2. Students interact with the dashboard to manage their academic activities.
+3. JavaScript processes user actions and updates the interface.
+4. Updated information is stored in browser LocalStorage.
+5. Previously saved information is restored when the application is reopened.
 
-## Project Structure
+---
+
+## 📂 Project Structure
 
 ```text
 student-planner/
-├── index.html    # Application markup and page sections
-├── style.css     # Layout, visual design, and responsive styles
-├── script.js     # StudyPlanner class and application behavior
-└── README.md     # Project documentation
+│
+├── index.html
+│   └── Main application structure
+│
+├── style.css
+│   └── Dashboard styling and layouts
+│
+├── script.js
+│   └── Application logic and interactions
+│
+├── study planner.png
+│
+└── README.md
+    └── Project documentation
 ```
 
-## How It Works
+---
 
-The application is initialized through the `StudyPlanner` class in `script.js`.
+## ⚙️ Getting Started
 
-1. The constructor reads previously saved values from `localStorage`.
-2. Event listeners are attached to the subject form, timer button, and schedule slots.
-3. `updateUI()` renders subject cards, completed-subject progress, and the current streak.
-4. User actions update the in-memory state.
-5. `saveToLocalStorage()` writes the current subjects, schedule, streak, and last study date to browser storage.
+Follow these steps to run the project locally.
 
-### Data stored in the browser
+### Prerequisites
 
-| Storage key | Stored value |
-|---|---|
-| `subjects` | Array of subjects, including name, priority, deadline, and progress |
-| `schedule` | Object keyed by weekday and time, containing task details and completion status |
-| `streak` | Current study streak |
-| `lastStudyDate` | Date of the most recently completed timed study session |
+- Git
+- Modern web browser
+- Visual Studio Code (recommended)
 
-Data is stored per browser and origin. It is not synchronized between devices and may be lost if browser site data is cleared.
+### Step 1: Clone the repository
 
-## Usage
+```bash
+git clone https://github.com/nikhilprakash31/student-planner.git
+```
 
-1. Open the application in a browser.
-2. Add a subject and choose its priority and deadline.
-3. Update the subject's progress as you study.
-4. Select a weekday/time slot and enter a schedule task.
-5. Mark schedule tasks complete as you finish them.
-6. Set a timer duration and start a focused study session.
-7. Review completed subjects and your study streak in the progress section.
+### Step 2: Navigate to the project directory
 
-## Deployment
+```bash
+cd student-planner
+```
 
-This is a static website and can be hosted using GitHub Pages:
+### Step 3: Run the application
 
-1. Push the project files to a GitHub repository.
-2. Open the repository's **Settings → Pages**.
-3. Under the build and deployment settings, select **Deploy from a branch**.
-4. Choose the branch containing the project (commonly `main`) and the repository root (`/`).
-5. Save and wait for GitHub Pages to publish the site.
-6. Open the published URL shown in the Pages settings.
+Open `index.html` in your browser.
 
-If `index.html` is in a subdirectory, configure the Pages source accordingly or move the site files to the selected publishing root.
+Alternatively, use the Live Server extension in Visual Studio Code.
 
-## Current Limitations
+**No additional dependencies, package installation, or build process are required.**
 
-The following points describe the current implementation rather than promised functionality:
+---
 
-- Data is saved only in the current browser's `localStorage`; there is no account, cloud sync, or multi-device persistence.
-- The weekly schedule is limited to Monday–Friday, with slots from 09:00 through 16:00.
-- The schedule's visible time-label column lists additional hours beyond the currently defined clickable slots.
-- The timer has no pause, resume, or reset controls.
-- When a timer finishes, the display resets to 25:00 even if a different duration was selected.
-- The streak is based on completed timer sessions, not on manually checking off schedule tasks.
-- There is no automated test suite or backend API in the current project.
+## 🌍 Deployment
 
-## Potential Improvements
+The application is deployed using Vercel.
 
-Ideas for future versions:
+**Live URL:** [https://student-planner-hazel.vercel.app/](https://student-planner-hazel.vercel.app/)
 
-- Add edit, search, filter, and archive actions for subjects.
-- Add weekend scheduling and customizable time slots.
-- Add pause, resume, reset, and session history to the timer.
-- Improve date handling and streak calculation across timezone changes.
-- Add daily/weekly analytics and a visual progress chart.
-- Add data export/import and optional cloud synchronization.
-- Add accessibility improvements, keyboard navigation, and automated tests.
-- Add input validation and safer DOM rendering for user-entered content.
+To deploy your own version:
 
-## Development Notes
+1. Import the repository into Vercel.
+2. Configure it as a static frontend project.
+3. Select the appropriate project root.
+4. Deploy the application.
+5. Access the generated deployment URL.
 
-The project intentionally uses browser-native technologies and has no third-party JavaScript dependencies to install. Font Awesome and Spotify are loaded as external embeds/resources, so those parts of the interface require an internet connection.
+---
 
-## Contributing
+## 🔮 Future Enhancements
 
-Contributions and suggestions are welcome.
+The following improvements are planned for future iterations:
+
+- [ ] User authentication and personalized dashboards.
+- [ ] Cloud database integration and cross-device synchronization.
+- [ ] Advanced Pomodoro timer with pause and resume.
+- [ ] Customizable weekly and weekend schedules.
+- [ ] Interactive academic analytics and progress charts.
+- [ ] Subject editing, searching, and filtering.
+- [ ] Assignment and examination reminders.
+- [ ] Study session history and productivity reports.
+- [ ] Data export and backup functionality.
+- [ ] Automated testing and accessibility improvements.
+
+---
+
+## ⚠️ Current Limitations
+
+- Data is stored locally in the browser and is not synchronized across devices.
+- The weekly timetable currently uses predefined weekday and time slots.
+- Timer controls are limited to starting a countdown session.
+- Study streaks are updated through completed timer sessions.
+- Spotify functionality depends on external service availability.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
 
 1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/your-feature`.
-3. Make and test your changes in a browser.
-4. Commit your work with a clear message.
-5. Push the branch and open a pull request describing the change.
+2. Create a feature branch.
 
-For bug reports, include the browser, steps to reproduce, expected behavior, and actual behavior.
+```bash
+git checkout -b feature/your-feature
+```
 
-## License
+3. Implement and test your changes.
+4. Commit your changes.
 
-No license file was included with the current project. Until a license is added, do not assume that others have permission to reuse, modify, or distribute the code. Add a `LICENSE` file if you intend to publish the project as open source.
+```bash
+git add .
+git commit -m "Add: describe your improvement"
+```
 
-## Author
+5. Push your branch.
 
-**<Your Name>**
+```bash
+git push origin feature/your-feature
+```
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Project repository: `https://github.com/<your-username>/<your-repository>`
+6. Open a Pull Request.
 
-Replace the placeholders above with your actual profile and repository details before publishing.
+---
+
+## 👨‍💻 Author
+
+**Nikhil Prakash**
+
+Software development enthusiast interested in building practical applications, improving programming skills, and exploring technology-driven solutions.
+
+\<p>
+&#x20; \<a href="[https://github.com/nikhilprakash31](https://github.com/nikhilprakash31)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-nikhilprakash31-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-nikhilprakash31-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile">
+&#x20; \</a>
+\</p>
+
+**Repository:** [nikhilprakash31/student-planner](https://github.com/nikhilprakash31/student-planner)
+
+**Live Application:** [Student Planner](https://student-planner-hazel.vercel.app/)
+
+---
+
+\<p align="center">
+&#x20; \<b>Built to make student productivity simpler and more organized.\</b>
+\</p>
